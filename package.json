@@ -1,0 +1,10 @@
+{
+  "name": "vj-gol",
+  "private": true,
+  "devDependencies": {
+    "shadow-cljs": "^2.28.0"
+  },
+  "dependencies": {
+    "quil": "^4.5.0"
+  }
+}

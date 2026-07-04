@@ -1,0 +1,8 @@
+{:source-paths ["src"]
+ :dependencies [[quil "4.3.1563"]]
+ :repositories [["clojars" "https://repo.clojars.org"]]
+ :builds {:app {:target :browser
+                :output-dir "public/cljs"
+                :asset-path "/cljs"
+                :modules {:main {:init-fn vj.core/init}}
+                :devtools {:after-load vj.core/reload}}}}
